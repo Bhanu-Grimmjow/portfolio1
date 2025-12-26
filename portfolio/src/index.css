@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+*{
+  font-family: "Outfit", sans-serif;
+}
+/* ORBIT ICON STYLE */
+.orbit {
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  top: 50%;
+  left: 50%;
+  margin-top: -18px;
+  margin-left: -18px;
+  border-radius: 50%;
+  padding: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ORBIT ANIMATIONS - DIFFERENT PATTERNS */
+@keyframes orbit {
+  from {
+    transform: rotate(0deg) translateX(250px) rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg) translateX(250px) rotate(-360deg);
+  }
+}
+
+@keyframes orbit-mid {
+  from {
+    transform: rotate(0deg) translateX(200px) rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg) translateX(200px) rotate(-360deg);
+  }
+}
+
+@keyframes orbit-close {
+  from {
+    transform: rotate(0deg) translateX(160px) rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg) translateX(160px) rotate(-360deg);
+  }
+}
+
+.orbit-1 {
+  animation: orbit 25s linear infinite;
+  transform: rotate(0deg) translateX(250px) rotate(0deg);
+}
+
+.orbit-2 {
+  animation: orbit-mid 30s linear infinite;
+  transform: rotate(60deg) translateX(200px) rotate(-60deg);
+}
+
+.orbit-3 {
+  animation: orbit-close 35s linear infinite;
+  transform: rotate(120deg) translateX(160px) rotate(-120deg);
+}
+
+.orbit-4 {
+  animation: orbit 28s linear infinite reverse;
+  transform: rotate(180deg) translateX(250px) rotate(-180deg);
+}
+
+.orbit-5 {
+  animation: orbit-mid 32s linear infinite reverse;
+  transform: rotate(240deg) translateX(200px) rotate(-240deg);
+}
+
+.orbit-6 {
+  animation: orbit-close 40s linear infinite;
+  transform: rotate(300deg) translateX(160px) rotate(-300deg);
+}
+
+.orbit-7 {
+  animation: orbit 45s linear infinite reverse;
+  transform: rotate(90deg) translateX(250px) rotate(-90deg);
+}
+
+.orbit-8 {
+  animation: orbit-mid 38s linear infinite;
+  transform: rotate(150deg) translateX(200px) rotate(-150deg);
+}
+
+.orbit-9 {
+  animation: orbit-close 42s linear infinite reverse;
+  transform: rotate(210deg) translateX(160px) rotate(-210deg);
+}
+body {
+  overflow-x: hidden;
+ 
+}
